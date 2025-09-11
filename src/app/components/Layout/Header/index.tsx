@@ -109,7 +109,8 @@ const Header: React.FC = () => {
               className='hidden lg:block bg-transparent text-darkmode border hover:bg-darkmode border-darkmode hover:text-white px-4 py-2 rounded-lg hover:cursor-pointer'
               onClick={() => {
                 setIsSignInOpen(true)
-              }}>
+              }}
+              disabled>
               Sign In
             </button>
             {isSignInOpen && (
@@ -134,7 +135,8 @@ const Header: React.FC = () => {
               className='hidden lg:block bg-darkmode text-white hover:bg-transparent hover:text-darkmode border border-darkmode px-4 py-2 rounded-lg hover:cursor-pointer'
               onClick={() => {
                 setIsSignUpOpen(true)
-              }}>
+              }}
+              disabled>
               Sign Up
             </button>
             {isSignUpOpen && (

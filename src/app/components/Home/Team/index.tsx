@@ -9,8 +9,7 @@ const Team = () => {
           Our team belives you deserve only the best.
         </h2>
         <h5 className='font-medium text-center pt-10 text-black/50 max-w-3xl mx-auto'>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor.
+          We dedicate our skills and passion to delivering work that exceeds expectations and creates lasting value.
         </h5>
         <div className='grid grid-cols-1 mt-16'>
           <Image

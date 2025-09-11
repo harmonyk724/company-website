@@ -14,7 +14,6 @@ const headerData: HeaderItem[] = [
   { label: 'Team', href: '#Team' },
   { label: 'FAQ', href: '#FAQ' },
   { label: 'Blog', href: '#Blog' },
-  { label: 'Docs', href: '/documentation' },
 ]
 
 // about data
@@ -23,57 +22,57 @@ const Aboutdata: aboutdata[] = [
     heading: 'About us.',
     imgSrc: '/images/aboutus/imgOne.svg',
     paragraph:
-      'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem',
+      'We work as an idea-centered organization advancing creative leadership and transforming dreams into wonders.',
     link: 'Learn more',
   },
   {
     heading: 'Services.',
     imgSrc: '/images/aboutus/imgTwo.svg',
     paragraph:
-      'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem',
+      'We craft solutions that blend creativity and technology, turning challenges into opportunities and visions into reality.',
     link: 'Learn more',
   },
   {
     heading: 'Our Works.',
     imgSrc: '/images/aboutus/imgThree.svg',
     paragraph:
-      'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem',
+      'From concept to creation, our works showcase the wonders of imagination transformed into reality.',
     link: 'Learn more',
   },
 ]
 
 // work-data
 const WorkData: workdata[] = [
-  {
-    profession: 'Co-founder',
-    name: 'John Doe',
-    imgSrc: '/images/wework/avatar.svg',
-  },
-  {
-    profession: 'Co-founder',
-    name: 'John Doe',
-    imgSrc: '/images/wework/avatar3.svg',
-  },
-  {
-    profession: 'Co-founder',
-    name: 'John Doe',
-    imgSrc: '/images/wework/avatar4.svg',
-  },
-  {
-    profession: 'Co-founder',
-    name: 'John Doe',
-    imgSrc: '/images/wework/avatar.svg',
-  },
-  {
-    profession: 'Co-founder',
-    name: 'John Doe',
-    imgSrc: '/images/wework/avatar3.svg',
-  },
-  {
-    profession: 'Co-founder',
-    name: 'John Doe',
-    imgSrc: '/images/wework/avatar4.svg',
-  },
+  // {
+  //   profession: 'Co-founder',
+  //   name: 'John Doe',
+  //   imgSrc: '/images/wework/avatar.svg',
+  // },
+  // {
+  //   profession: 'Co-founder',
+  //   name: 'John Doe',
+  //   imgSrc: '/images/wework/avatar3.svg',
+  // },
+  // {
+  //   profession: 'Co-founder',
+  //   name: 'John Doe',
+  //   imgSrc: '/images/wework/avatar4.svg',
+  // },
+  // {
+  //   profession: 'Co-founder',
+  //   name: 'John Doe',
+  //   imgSrc: '/images/wework/avatar.svg',
+  // },
+  // {
+  //   profession: 'Co-founder',
+  //   name: 'John Doe',
+  //   imgSrc: '/images/wework/avatar3.svg',
+  // },
+  // {
+  //   profession: 'Co-founder',
+  //   name: 'John Doe',
+  //   imgSrc: '/images/wework/avatar4.svg',
+  // },
 ]
 
 // featured data

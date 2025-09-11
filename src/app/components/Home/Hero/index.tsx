@@ -24,12 +24,14 @@ const Hero = () => {
       <div className='container mx-auto pt-24 max-w-7xl px-4'>
         <div className='grid grid-cols-12 justify-center items-center'>
           <div className='col-span-12 xl:col-span-5 lg:col-span-6 md:col-span-12 sm:col-span-12'>
-            <div className='py-2 px-5 bg-primary/15 rounded-full w-fit'>
-              <p className='text-primary text-lg font-bold'>DESIGN AGENCY</p>
+            <div className='py-2 px-5 bg-primary/15 rounded-full w-fit mb-5'>
+              <p className='text-primary text-lg font-bold'>Software Development Agency</p>
             </div>
-            <h1>
-              Dedicated to bring your ideas to life.
-            </h1>
+            <h4 className='mb-4'>Busy Building Solutions</h4>
+            <p className='text-lg font-normal text-black group-hover:text-white mb-5'>
+              At VectoMesh, we discussed the argument about how technology is good in a changing world. As your software development partner, we offer you best-ofbreed ideas and flawless solutions that match your business.
+              Let's Build Your Vision!
+            </p>
             <Link href={'#'}>
               <button className='bg-primary text-white text-xl font-semibold py-5 px-12 rounded-full hover:bg-darkmode hover:cursor-pointer mt-10'>
                 Get started

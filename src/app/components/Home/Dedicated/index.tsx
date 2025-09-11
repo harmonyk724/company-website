@@ -14,19 +14,9 @@ const Dedicated = () => {
             alt='spiral-design'
             className='absolute left-0 top-0 hidden lg:block -z-10'
           />
-          {/* Left Column */}
-          <div className='col-span-12 lg:col-span-6 justify-self-center'>
-            <Image
-              src='/images/dedicated/man.svg'
-              alt='man-icon'
-              width={416}
-              height={530}
-              className='mx-auto md:mx-0'
-            />
-          </div>
 
           {/* Right Column */}
-          <div className='col-span-12 lg:col-span-6'>
+          <div className='col-span-12 lg:col-span-12'>
             <div className='relative'>
               <Image
                 src='/images/dedicated/comma.svg'
@@ -37,14 +27,13 @@ const Dedicated = () => {
               />
             </div>
             <h2 className='text-center -mr-1 lg:text-start lg:leading-20 leading-14'>
-              “Dedicated to help people’s design needs.”
+              “Designing with purpose, creating with passion.”
             </h2>
             <p className='text-xl font-medium text-black/55 mt-5 text-center lg:text-start'>
-              Quis ipsum suspendisse ultrices gravida risus commodo viverra
-              maecenas accumsan lacus vel facilisis
+              Each project we deliver reflects imagination, innovation, and purpose — crafted to inspire and built to last.
             </p>
             <h5 className='mt-12 lg:pl-32 relative lg:before:block before:hidden before:absolute before:bg-black before:h-0.5 before:w-24 before:left-0 before:bottom-1/2 text-center lg:text-start'>
-              Cathy Hills, CEO
+              Tahar Meftah, CEO
             </h5>
           </div>
         </div>

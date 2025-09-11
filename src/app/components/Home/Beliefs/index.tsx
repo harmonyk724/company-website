@@ -20,8 +20,7 @@ const Beliefs = () => {
               </span>
             </h3>
             <p className='text-lg text-white/75 pt-2 mb-16 text-center sm:text-start'>
-              Quis ipsum suspendisse ultrices gravida risus commodo viverra
-              maecenas accumsan lacus vel facilisis.
+              We believe that true success comes from integrity, dedication, and delivering value that lasts.
             </p>
             <div className='text-center sm:text-start'>
               <Link
@@ -43,8 +42,7 @@ const Beliefs = () => {
                 you have.
               </h3>
               <p className='pt-2 mb-16 text-center sm:text-start text-black/75 text-lg'>
-                Quis ipsum suspendisse ultrices gravida risus commodo viverra
-                maecenas accumsan lacus vel facilisis.
+                Every great idea deserves a foundation — we build with vision, passion, and care.
               </p>
               <div className='text-center sm:text-start'>
                 <Link
